@@ -1,0 +1,11 @@
+dataset,path,file_name,split_official,label,file_bytes,readable
+kaggle_us,data/raw/kaggle_us/data/test/infected/OIP.jpg,OIP.jpg,test,1,0,False
+kaggle_us,data/raw/kaggle_us/data/test/infected/R.jpg,R.jpg,test,1,0,False
+kaggle_us,data/raw/kaggle_us/data/test/infected/WhatsApp Image 2022-04-01 at 3.49.22 PM.jpeg,WhatsApp Image 2022-04-01 at 3.49.22 PM.jpeg,test,1,0,False
+kaggle_us,data/raw/kaggle_us/data/test/infected/WhatsApp Image 2022-04-01 at 3.49.45 PM.jpeg,WhatsApp Image 2022-04-01 at 3.49.45 PM.jpeg,test,1,0,False
+kaggle_us,data/raw/kaggle_us/data/test/infected/WhatsApp Image 2022-04-01 at 3.50.05 PM.jpeg,WhatsApp Image 2022-04-01 at 3.50.05 PM.jpeg,test,1,0,False
+kaggle_us,data/raw/kaggle_us/data/test/infected/WhatsApp Image 2022-04-01 at 3.50.20 PM.jpeg,WhatsApp Image 2022-04-01 at 3.50.20 PM.jpeg,test,1,0,False
+kaggle_us,data/raw/kaggle_us/data/test/notinfected/OIP (1).jpg,OIP (1).jpg,test,0,0,False
+kaggle_us,data/raw/kaggle_us/data/test/notinfected/WhatsApp Image 2022-04-01 at 3.35.25 PM.jpeg,WhatsApp Image 2022-04-01 at 3.35.25 PM.jpeg,test,0,0,False
+kaggle_us,data/raw/kaggle_us/data/test/notinfected/WhatsApp Image 2022-04-01 at 3.39.07 PM.jpeg,WhatsApp Image 2022-04-01 at 3.39.07 PM.jpeg,test,0,0,False
+kaggle_us,data/raw/kaggle_us/data/test/notinfected/img_0_7.jpg,img_0_7.jpg,test,0,0,False

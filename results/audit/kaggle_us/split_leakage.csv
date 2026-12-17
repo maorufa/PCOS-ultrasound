@@ -1,0 +1,10 @@
+dataset,phash_threshold,test_images,test_with_dup_in_train,pct
+kaggle_us,0,1922,1922,100.0
+kaggle_us,2,1922,1922,100.0
+kaggle_us,4,1922,1922,100.0
+kaggle_us,6,1922,1922,100.0
+kaggle_us,8,1922,1922,100.0
+kaggle_us,10,1922,1922,100.0
+kaggle_us,12,1922,1922,100.0
+kaggle_us,14,1922,1922,100.0
+kaggle_us,16,1922,1922,100.0

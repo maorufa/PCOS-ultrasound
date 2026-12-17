@@ -1,0 +1,9 @@
+The duplicate-cluster lists, split files and result tables in data/manifests/
+and results/ are licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+This repository does not redistribute any dataset images. The original
+datasets remain under their own licences:
+- PCOSGen (Handa et al., Zenodo): CC BY 4.0
+- Kaggle "PCOS detection using ultrasound images": see its Kaggle page
+- Figshare "PCOS Dataset" (Indirani A): see its Figshare page
